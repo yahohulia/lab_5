@@ -1,0 +1,35 @@
+[
+  {
+    "LastName": "Іванов",
+    "FirstName": "Іван",
+    "Course": 5,
+    "StudentTicket": "KB100",
+    "ServedInArmy": true,
+    "MilitaryTicketNumber": "MT001"
+  },
+  {
+    "LastName": "Петров",
+    "FirstName": "Петро",
+    "Course": 5,
+    "StudentTicket": "KB101",
+    "ServedInArmy": true,
+    "MilitaryTicketNumber": "MT002"
+  },
+  {
+    "LastName": "Сидоров",
+    "FirstName": "Сидір",
+    "Course": 4,
+    "StudentTicket": "KB102",
+    "ServedInArmy": false,
+    "MilitaryTicketNumber": null
+  },
+  {
+    "LastName": "Коваленко",
+    "FirstName": "Олександр",
+    "Course": 3,
+    "StudentTicket": "KB103",
+    "ServedInArmy": false,
+    "MilitaryTicketNumber": null
+  }
+]
+
